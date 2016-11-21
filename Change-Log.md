@@ -1,5 +1,13 @@
 This page contains all of the latest changes to RentWarp!
 
+
+### Updated GitHub / Updated New Features
+* Completely ovrhauled the github page with updated files
+* Added new GUI for /colors
+* Added new GUI for /warp
+* Added new /renwarp rename {oldName} {newName}
+* Added permission node for Rename
+
 ### Spigot/Bukkit 1.9 Issue Log / Future Plans
 * Fixed issue with PlayerWarpersListener, when a player attmepted to warp, if they moved it didnt cancel the warp
 * Fixed issue with scheduledExpiredWarpsCheck, Fixed casting issue with getPlayer()
