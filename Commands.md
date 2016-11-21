@@ -11,7 +11,7 @@
 > This command by it self will display a list of warps.
 
 **/warp {warpName}** (Command Alias's: /warp, /rentwarp teleport {warpName}) 
-> This command as defined will teleport you to the designated warp, if you don't designate a warp name, it will be default show the warp list.
+> This command as defined will teleport you to the designated warp, if you don't designate a warp name, You will be presented with the following clickable GUI (http://i.imgur.com/OWit22l.gif).
 
 **/warpcost** (Command Alias's: /wc, /rentwarp prices) 
 > This command will tell you how much it would cost to create a warp, and how much it would cost to add "air time" (add 30 days).
@@ -47,7 +47,7 @@
 > Provides a link to tutorial information about rentwarp.
 
 **/colors** (Command Alias's: /c, /rentwarp colors) 
-> This command displays all the colors codes and shows what color they are. This is useful for customization of warp greetings!
+> This command displays all the colors codes and shows what color they are. This is useful for customization of warp greetings! (http://i.imgur.com/g54amtP.gif)
 
 ### Staff Commands 
 **/rentwarp reload** 
