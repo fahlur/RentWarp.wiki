@@ -40,6 +40,9 @@
 **/rentwarp requiresign**  (Command Alias's: /rw rs) 
 > Makes it so the only way to teleport to a designated warp is via warp sign.
 
+**/rentwarp rename {oldWarpName} {newWarpName}**
+> Makes it so you can rename a warps name!
+
 **/rentwarp tutorial** (Command Alias's: /rw t) 
 > Provides a link to tutorial information about rentwarp.
 
