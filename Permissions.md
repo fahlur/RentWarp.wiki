@@ -26,6 +26,9 @@
 **RentWarp.Admin.RequireSign**
 > Ability to make any warp require a sign
 
+**RentWarp.Admin.Rename**
+> Ability to rename a warp
+
 ***
 
 **RentWarp.Player**
